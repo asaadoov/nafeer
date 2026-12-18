@@ -1,0 +1,16 @@
+# The same TEST -> BUILD stages, as they would run in GitHub Actions.
+# The live demo runs pipeline.sh locally instead, so it needs no internet.
+name: nafeer-pipeline
+on: [push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --target test .
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --target release --build-arg VERSION=${{ github.sha }} -t nafeer:${{ github.sha }} .
