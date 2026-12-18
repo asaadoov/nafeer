@@ -5,7 +5,7 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-GREETING = "Hello DevFest Khartoum"
+GREETING = "Hello from Nafeer"
 VERSION = os.environ.get("APP_VERSION", "dev")
 
 PAGE = """<!doctype html>
