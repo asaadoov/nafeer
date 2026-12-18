@@ -16,6 +16,7 @@ RUN pytest -q
 FROM base AS release
 RUN useradd --create-home appuser
 COPY app.py .
+COPY static ./static
 ARG VERSION=dev
 ENV APP_VERSION=$VERSION
 USER appuser

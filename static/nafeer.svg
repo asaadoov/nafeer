@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-labelledby="t">
+<title id="t">Neighbours in a Sudanese village passing mud bricks hand to hand to build a house together</title>
+<rect width="1000" height="400" fill="#fdf3e1"/>
+<circle cx="860" cy="80" r="44" fill="#fbbc04"/>
+<rect y="330" width="1000" height="70" fill="#e8c07d"/>
+<g fill="#4e8a3a"><rect x="86" y="170" width="12" height="160" fill="#8a5a2b"/>
+<path d="M92 172c-40-8-70 6-86 26 30-14 58-14 86-12z"/><path d="M92 172c40-10 72 2 90 22-32-12-62-12-90-8z"/>
+<path d="M92 170c-20-34-52-44-78-40 28 6 52 20 70 42z"/><path d="M92 170c18-34 50-46 78-42-28 8-50 22-68 44z"/></g>
+<g><rect x="690" y="200" width="230" height="130" fill="#c0703a"/>
+<rect x="680" y="186" width="250" height="18" fill="#8a4a22"/>
+<rect x="780" y="250" width="50" height="80" fill="#5b2f12"/>
+<g stroke="#a65a2a" stroke-width="3"><path d="M690 235h230M690 270h90M830 270h90M690 305h90M830 305h90"/>
+<path d="M740 200v35M860 200v35M720 235v35M890 235v35M745 270v35M870 270v35"/></g>
+<rect x="640" y="146" width="44" height="24" fill="#c0703a" stroke="#8a4a22" stroke-width="3"/></g>
+<g id="p">
+<circle cx="0" cy="-118" r="20" fill="#6b3f22"/>
+<path d="M-22-96h44l12 96h-68z"/>
+<path d="M-18-84l-30 38M18-84l30 38" stroke="#6b3f22" stroke-width="10" stroke-linecap="round"/>
+</g>
+<use href="#p" x="230" y="330" fill="#ea4335"/>
+<use href="#p" x="330" y="330" fill="#4285f4"/>
+<use href="#p" x="430" y="330" fill="#ffffff" stroke="#1e1e1e" stroke-width="2"/>
+<use href="#p" x="530" y="330" fill="#34a853"/>
+<use href="#p" x="630" y="330" fill="#fbbc04"/>
+<g fill="#c0703a" stroke="#8a4a22" stroke-width="3">
+<rect x="262" y="272" width="36" height="20"/><rect x="362" y="272" width="36" height="20"/>
+<rect x="462" y="272" width="36" height="20"/><rect x="562" y="272" width="36" height="20"/>
+<rect x="150" y="306" width="36" height="20"/><rect x="150" y="286" width="36" height="20"/><rect x="190" y="306" width="36" height="20"/></g>
+</svg>
