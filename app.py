@@ -26,7 +26,7 @@ code{{background:#c3ecf6;border:2px solid #1e1e1e;border-radius:12px;padding:4px
 <span style="background:#34a853"></span><span style="background:#fbbc04"></span></div>
 <img src="/static/nafeer.svg" alt="Neighbours in a Sudanese village passing mud bricks hand to hand to build a house together">
 <h1>{greeting}</h1>
-<p class="what"><b>Nafeer (نفير)</b>: when someone in Suadn has a big job, everyone comes to help, and it gets done together.</p>
+<p class="what"><b>Nafeer (نفير)</b>: when someone in Sudan has a big job, everyone comes to help, and it gets done together.</p>
 <p>version <code>{version}</code></p>
 </main></body></html>"""
 
