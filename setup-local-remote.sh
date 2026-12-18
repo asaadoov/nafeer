@@ -37,4 +37,9 @@ chmod +x "$REMOTE_DIR/hooks/post-receive"
 
 git remote remove production 2>/dev/null || true
 git remote add production "$REMOTE_DIR"
+if gh_url="$(git remote get-url github 2>/dev/null)"; then
+  git remote set-url --add --push production "$REMOTE_DIR"
+  git remote set-url --add --push production "$gh_url"
+  echo "A push to production also goes to GitHub: $gh_url"
+fi
 echo "Ready. Push with:  git push production main"
