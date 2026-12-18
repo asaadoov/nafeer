@@ -38,4 +38,4 @@ def home():
 
 @app.get("/healthz")
 def healthz():
-    return jsonify(status="ok", version=VERSION)
+    return jsonify(status="broken", version=VERSION)
